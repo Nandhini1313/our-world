@@ -1,11 +1,3 @@
-/* OUR WORLD — lock screen.
-   ✦ Change the two logins just below. Everything else (links, kavithai, photos,
-     memories) is written directly in index.html. */
-const LOGINS = [
-  { email: "kshivanandhini1313@gmail.com",  password: "Nandhini@1313" },
-  { email: "inbakumarrajagopal@gmail.com", password: "Inba@175" },
-];
-
   (() => {
     "use strict";
     const $ = (s) => document.querySelector(s);
@@ -87,3 +79,10 @@ const LOGINS = [
       const t = el("div", "txt"); [b, s].forEach((x) => x && t.append(x)); c.append(t);
     });
   })();
+const LOGINS = [
+  { email: "kshivanandhini1313@gmail.com",  password: "Nandhini@1313" },
+  { email: "inbakumarrajagopal@gmail.com", password: "Inba@175" },
+];
+
+
+
