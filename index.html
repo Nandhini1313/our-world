@@ -33,7 +33,6 @@
   <div class="chapter" data-target="photos">Photos</div>
   <div class="chapter" data-target="memories">Memories</div>
   <div class="chapter" data-target="dreams">Dreams</div>
-  <button class="upload-ball" id="uploadFab" type="button" aria-expanded="false" aria-controls="uploadDrawer"><b>＋</b>Upload</button>
 </nav>
 
 <!-- WELCOME -->
@@ -103,7 +102,12 @@
   </div>
 </section>
 
-<!-- PROJECTS -->
+<!-- =====================================================================
+     LOVE SITES
+     To add a link: copy one whole card (START CARD to END CARD), paste it
+     under the last card, then change the title, the note and the link.
+     The numbers 01, 02, 03... fill in by themselves.
+     ===================================================================== -->
 <section class="scene" id="projects">
   <div class="project-glow glow1"></div><div class="project-glow glow2"></div>
   <div class="projects-heading">
@@ -113,50 +117,98 @@
   </div>
 
   <div class="projects-grid">
-    <!-- <div class="project-card glass"><div class="project-number">01</div><h2>Memory Universe</h2><p>A cinematic digital home for moments and dreams.</p></div>
-    <div class="project-card glass"><div class="project-number">02</div><h2>Creative Portfolio</h2><p>Interactive experiences and visual storytelling ideas.</p></div>
-    <div class="project-card glass"><div class="project-number">03</div><h2>Future Concepts</h2><p>Imagined worlds and futuristic digital experiences.</p></div>
-    <div class="project-card glass"><div class="project-number">04</div><h2>Dream Archive</h2><p>A universe of saved memories, reels and emotions.</p></div> -->
-    <div id="projectList" style="display:contents"></div>
+
+    <!-- ===== START CARD ===== -->
+    <div class="project-card user glass">
+      <div class="project-number"></div>
+      <h2>Nandhini B'day</h2>
+      <p>2025</p>
+      <div class="pc-actions"><a href="https://example.com" target="_blank" rel="noopener noreferrer">Open link</a></div>
+    </div>
+    <!-- ===== END CARD ===== -->
+
   </div>
 </section>
 
-<!-- KAVITHAI -->
+
+<!-- =====================================================================
+     KAVITHAI
+     To add a poem: copy one whole poem (START POEM to END POEM), paste it
+     under the last one, then write your lines.
+     Start the first line right after  <p class="poem-body">  and end the
+     last line right before  </p>  . Every new line you type stays a new line.
+     ===================================================================== -->
 <section class="scene" id="kavithai">
   <div class="projects-heading">
     <span class="scene-tag pink">POETRY</span>
     <h1 class="projects-title">Kavithaigal</h1>
     <p class="projects-subtitle">Words that stayed when everything else was quiet</p>
   </div>
-  <div class="poem-grid" id="poemList"></div>
+
+  <div class="poem-grid" id="poemList">
+
+    <!-- ===== START POEM ===== -->
+    <article class="poem-card glass">
+      <h2>நிலவு</h2>
+      <p class="poem-body">நிலவின் ஒளியில்
+        நினைவுகள் மிதக்கின்றன,
+        உன் பெயர் சொல்லும்
+        ஒவ்வொரு இரவிலும்…</p>
+      <footer>11 Dec 2026</footer>
+    </article>
+    <!-- ===== END POEM ===== -->
+
+  </div>
 </section>
 
-<!-- PHOTOS -->
+
+<!-- =====================================================================
+     PHOTOS
+     To add a photo, copy ONE of the two lines below (without the comment
+     marks around the whole group) and paste it between the gallery tags.
+       A) photo saved in an "images" folder on GitHub
+       B) photo on Google Drive (shared "Anyone with the link"):
+          FILE_ID is the long text between /d/ and /view in the Drive link
+     ===================================================================== -->
 <section class="scene" id="photos">
   <div class="projects-heading">
     <span class="scene-tag">GALLERY</span>
     <h1 class="projects-title">Photos</h1>
     <p class="projects-subtitle">Moments, kept in one place</p>
   </div>
-  <div class="gallery" id="photoList"></div>
+
+  <div class="gallery" id="photoList"><!--
+
+    A)  <figure class="photo glass"><img src="images/photo1.jpg" alt="Our photo"></figure>
+
+    B)  <figure class="photo glass"><img src="https://drive.google.com/thumbnail?id=FILE_ID&sz=w1600" alt="Our photo" referrerpolicy="no-referrer"></figure>
+
+  --></div>
 </section>
 
-<!-- MEMORIES -->
+
+<!-- =====================================================================
+     MEMORIES
+     Same idea as photos, with a small caption under each picture.
+     Copy ONE of the two lines below (without the comment marks around the
+     whole group) and paste it between the memories tags.
+     ===================================================================== -->
 <section class="scene" id="memories">
   <div class="memory-heading">
     <span class="scene-tag">MEMORY ARCHIVE</span>
     <h1 class="memory-title">Memories</h1>
     <p class="memory-subtitle">Tiny fragments of moments, preserved forever in time</p>
   </div>
-  <div class="memory-world" id="memoryWorld">
-    <!-- <div class="memory-polaroid glass m1"><img src="https://picsum.photos/400/500?1" alt=""><span>A beautiful day ✨</span></div>
-    <div class="memory-polaroid glass m2"><img src="https://picsum.photos/400/550?2" alt=""><span>Endless laughter 🌙</span></div>
-    <div class="memory-reel glass m3"><video autoplay muted loop playsinline><source src="" type="video/mp4"></video><span>Cinematic moments 🎬</span></div>
-    <div class="memory-polaroid glass m4"><img src="https://picsum.photos/400/530?3" alt=""><span>Warm memories ☁️</span></div>
-    <div class="memory-polaroid glass m5"><img src="https://picsum.photos/400/520?4" alt=""><span>Dreamy evenings 🌸</span></div> -->
-  </div>
-  <div class="memory-uploads" id="memoryList" hidden></div>
+
+  <div class="memory-uploads" id="memoryList"><!--
+
+    A)  <figure class="mem-card glass"><img src="images/memory1.jpg" alt="Memory"><span>A beautiful day ✨</span></figure>
+
+    B)  <figure class="mem-card glass"><img src="https://drive.google.com/thumbnail?id=FILE_ID&sz=w1600" alt="Memory" referrerpolicy="no-referrer"><span>A beautiful day ✨</span></figure>
+
+  --></div>
 </section>
+
 
 <!-- DREAMS -->
 <section class="scene" id="dreams">
@@ -176,52 +228,8 @@
   </div>
 </section>
 
-<aside class="upload-drawer" id="uploadDrawer" aria-label="Uploads" hidden>
-  <div class="ud-head"><h2>Uploads</h2><button type="button" class="ud-close" id="udClose" aria-label="Close uploads">×</button></div>
-  <div class="ud-tabs" role="tablist">
-    <button type="button" role="tab" class="on" data-tab="photoForm">Photos</button>
-    <button type="button" role="tab" data-tab="projectForm">Projects</button>
-    <button type="button" role="tab" data-tab="memoryForm">Memories</button>
-    <button type="button" role="tab" data-tab="poemForm">Kavithai</button>
-  </div>
-  <div class="ud-body">
-  <form class="upload-panel" id="photoForm">
-    <label class="dropzone" data-hint="Drop photos here, or click to choose">
-      <input type="file" accept="image/*" multiple>
-      <span class="dz-text">Drop photos here, or click to choose</span>
-    </label>
-  </form>
-
-  <form class="upload-panel" id="projectForm" autocomplete="off">
-    <h2>Add a project link</h2>
-    <div class="field-row">
-      <input class="field" name="title" placeholder="Project title" required maxlength="80" aria-label="Project title">
-      <input class="field" name="desc" placeholder="Short description" maxlength="160" aria-label="Project description">
-    </div>
-    <input class="field" name="url" type="text" inputmode="url" placeholder="Paste project link (https://…)" required aria-label="Project link">
-    <button class="btn" type="submit">Add project</button>
-  </form>
-
-  <form class="upload-panel" id="memoryForm" autocomplete="off">
-    <h2>Add memories</h2>
-    <input class="field" name="caption" placeholder="Caption, e.g. A beautiful day ✨ (optional)" maxlength="60" aria-label="Memory caption">
-    <label class="dropzone" data-hint="Drop memory photos here, or click to choose">
-      <input type="file" accept="image/*" multiple>
-      <span class="dz-text">Drop memory photos here, or click to choose</span>
-    </label>
-    <button class="btn" type="submit">Add to memories</button>
-  </form>
-  <form class="upload-panel" id="poemForm" autocomplete="off">
-    <h2>Write a new kavithai</h2>
-    <input class="field" name="title" placeholder="Title" required maxlength="80" aria-label="Poem title">
-    <textarea class="field poem-input" name="body" rows="6" placeholder="Write your kavithai here — line breaks are kept" required aria-label="Poem text"></textarea>
-    <button class="btn" type="submit">Publish kavithai</button>
-  </form>
-  </div>
-</aside>
 
 <div class="lightbox" id="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
-<div class="toast" id="toast" role="status"></div>
 
 <script src="script.js" defer></script>
 <script src="app.js" defer></script>
