@@ -62,7 +62,7 @@
     });
 
     document.body.classList.add("locked");
-    gate.append(el("small", "gate-ver", "v11"));
+    gate.append(el("small", "gate-ver"));
     goStep(0);
     try { localStorage.removeItem("ow-ok"); } catch {} // old "remember me" is switched off: the login page shows on every visit
   
