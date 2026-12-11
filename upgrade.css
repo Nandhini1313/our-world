@@ -397,8 +397,10 @@ body.locked{overflow:hidden}
   }
 }
 
-
-
-
-
-
+/* ---------- hand-written cards: auto numbers + friendly empty states ---------- */
+.projects-grid{counter-reset:site}
+.project-card.user{counter-increment:site}
+.project-number::before{content:counter(site,decimal-leading-zero)}
+.gallery:empty::before,.memory-uploads:empty::before{content:"📷  Photos will appear here soon";display:block;column-span:all;width:min(520px,100%);margin:0 auto;padding:32px 24px;text-align:center;border:1px solid var(--line);border-radius:26px;background:rgba(255,255,255,.05);color:var(--muted)}
+.memory-uploads:empty::before{content:"🌙  Memories will appear here soon"}
+a.project-card{color:inherit;text-decoration:none}
